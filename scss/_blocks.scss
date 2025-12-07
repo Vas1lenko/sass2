@@ -1,0 +1,21 @@
+.blocks-container {
+  width: $container-width;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.block {
+  background: #f3f3f3;
+  padding: 15px;
+  border: 1px solid #ccc;
+}
+
+.block-half { width: $container-width * 0.5; }
+.block-third { width: $container-width / 3; }
+.block-two-thirds { width: $container-width * (2/3); }
+
+.block-high { height: $base-height * 2; }
+.block-low { height: $base-height * 0.5; }
+
+.block h3 { font-size: $base-font-size * 1.5; }

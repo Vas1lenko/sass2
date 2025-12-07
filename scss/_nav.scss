@@ -1,0 +1,23 @@
+.nav-menu {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+
+  .nav-item {
+    a {
+      color: #333;
+      text-decoration: none;
+
+      &:hover {
+        color: $primary-color;
+        text-decoration: underline;
+      }
+    }
+
+    &--active a {
+      color: $primary-color;
+      font-weight: bold;
+    }
+  }
+}

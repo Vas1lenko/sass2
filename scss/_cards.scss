@@ -1,0 +1,15 @@
+.cards-container {
+  @include flex-center;
+  gap: $spacing;
+  padding: $spacing;
+}
+
+.card {
+  width: 150px;
+  height: 100px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 8px;
+
+  @include box-shadow(2px, 4px, 8px, rgba(0, 0, 0, 0.2));
+}
